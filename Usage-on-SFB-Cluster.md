@@ -35,7 +35,7 @@ Host sfbclust
 ssh tunnel (note: runs in foreground)
 
 ```
-ssh -L 8746:129.217.31.62:8746 sfbclust
+ssh -L 5000:129.217.31.62:5000 sfbclust
 ```
 
 ssh tunnel in background
